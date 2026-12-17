@@ -26,6 +26,18 @@
    "status": "interested"
   },
   {
+   "id": "rph-1287230",
+   "name": "Sunday Morning Hyperia City Set Championship",
+   "start": "2027-01-17T09:00:00Z",
+   "end": "2027-01-17T21:00:00Z",
+   "allDay": false,
+   "store": "Ikigai Manga Shop",
+   "city": "Genève",
+   "kind": "setchamp",
+   "url": "https://tcg.ravensburgerplay.com/events/1287230",
+   "status": "going"
+  },
+  {
    "id": "rph-1241203",
    "name": "Hyperia City Set Championship - Qualif pour Local Qualifier !!",
    "start": "2027-01-24T09:00:00Z",
