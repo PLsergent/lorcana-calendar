@@ -1,0 +1,41 @@
+{
+ "updated": "20261217T155540Z",
+ "events": [
+  {
+   "id": "rph-1229602",
+   "name": "Tournoi de Noël - Coffret Curator et D23",
+   "start": "2026-12-20T09:00:00Z",
+   "end": "2026-12-20T19:00:00Z",
+   "allDay": false,
+   "store": "Les Hauts Plateaux",
+   "city": "Bulle",
+   "kind": "store",
+   "url": "https://tcg.ravensburgerplay.com/events/1229602",
+   "status": "going"
+  },
+  {
+   "id": "rph-1074657",
+   "name": "Hyperia City Set Championship",
+   "start": "2027-01-09T09:00:00Z",
+   "end": "2027-01-09T17:00:00Z",
+   "allDay": false,
+   "store": "Mighty Games",
+   "city": "Lausanne",
+   "kind": "setchamp",
+   "url": "https://tcg.ravensburgerplay.com/events/1074657",
+   "status": "interested"
+  },
+  {
+   "id": "rph-1241203",
+   "name": "Hyperia City Set Championship - Qualif pour Local Qualifier !!",
+   "start": "2027-01-24T09:00:00Z",
+   "end": "2027-01-24T19:00:00Z",
+   "allDay": false,
+   "store": "Les Hauts Plateaux",
+   "city": "Bulle",
+   "kind": "setchamp",
+   "url": "https://tcg.ravensburgerplay.com/events/1241203",
+   "status": "going"
+  }
+ ]
+}
