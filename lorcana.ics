@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lorcana-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lorcana events around Lausanne
+X-WR-TIMEZONE:Europe/Zurich
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:rph-1241207@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20261218T173000Z
+DTEND:20261218T213000Z
+SUMMARY:World Championship Celebration
+LOCATION:Les Hauts Plateaux\, 43 Chemin de Folliéran\, CH-1630 Bulle\, S
+ WITZERLAND
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1241207\nIn
+ finity Constructed\n10 CHF\n5 of 12 places taken\n34 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1241207
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1268172@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20261219T120000Z
+DTEND:20261219T143000Z
+SUMMARY:🔥 Win des Booster - Tournoi chez Oupi Disney Lorcana
+LOCATION:Oupi\, 88 Rue du Commerce\, 74700 SALLANCHES\, FRANCE
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1268172\nCo
+ re Constructed\n10 EUR\n3 of 16 places taken\n65 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1268172
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1229602@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20261220T090000Z
+DTEND:20261220T190000Z
+SUMMARY:Tournoi de Noël - Coffret Curator et D23
+LOCATION:Les Hauts Plateaux\, Grand-Rue 26\, 1630 Bulle\, Switzerland
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1229602\nCo
+ re Constructed\n25 CHF\n25 of 32 places taken\n34 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1229602
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1245818@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270109T081500Z
+DTEND:20270109T181500Z
+SUMMARY:Championnat de set 14 - Hyperia city
+LOCATION:Le Domaine des Jeux\, 12 Rue Pertuiset\, 74130 BONNEVILLE\, FRAN
+ CE
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1245818\nCo
+ re Constructed\n20 EUR\n20 of 20 places taken\n52 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1245818
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1074657@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270109T090000Z
+DTEND:20270109T170000Z
+SUMMARY:Hyperia City Set Championship
+LOCATION:Mighty Games\, 43 Rue de Bourg\, CH-1003 Lausanne\, SWITZERLAND
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1074657\nCo
+ re Constructed\n20 CHF\n6 of 16 places taken\n0 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1074657
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1300772@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270109T090000Z
+DTEND:20270109T170000Z
+SUMMARY:Championnat de set N°14 Hyperia City CJM
+LOCATION:Ca Joue !\, 2 Rue du Collège\, 25500 MORTEAU\, FRANCE
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1300772\nCo
+ re Constructed\n20 EUR\n6 of 12 places taken\n60 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1300772
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1269724@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270109T090000Z
+DTEND:20270109T170000Z
+SUMMARY:🔥 Championnat de Set 14 : Hyperia City Chez Oupi
+LOCATION:Oupi\, 88 Rue du Commerce\, 74700 SALLANCHES\, FRANCE
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1269724\nCo
+ re Constructed\n20 EUR\n2 of 12 places taken\n65 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1269724
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1287200@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270110T093000Z
+DTEND:20270110T173000Z
+SUMMARY:Draft Arena - Hyperia City Set Championship (10.01.27 - 10h30)
+LOCATION:Draft Arena\, Rue des Champs-Lovats 7\, CH-1400 Yverdon\, SWITZE
+ RLAND
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1287200\nCo
+ re Constructed\n10 CHF\n1 of 16 places taken\n27 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1287200
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1296224@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270116T090000Z
+DTEND:20270116T190000Z
+SUMMARY:Hyperia City Set Championship
+LOCATION:L'épée à 2 Nains\, 3 Rue des Corps-Saints\, CH-1201 Geneva\, 
+ SWITZERLAND
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1296224\nCo
+ re Constructed\n15 CHF\n3 of 24 places taken\n51 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1296224
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1268100@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270116T123000Z
+DTEND:20270116T203000Z
+SUMMARY:Saturday Afternoon Hyperia City Set Championship
+LOCATION:TERRE _DE_JEUX\, 23 Av. de la Gare\, 74700 SALLANCHES\, FRANCE
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1268100\nCo
+ re Constructed\n15 EUR\n8 of 16 places taken\n65 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1268100
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1287193@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270116T213000Z
+DTEND:20270117T053000Z
+SUMMARY:Saturday Night Hyperia City Set Championship
+LOCATION:Kyzuna Store\, Grand-Rue 21\, CH-1350 Orbe\, SWITZERLAND
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1287193\nCo
+ re Constructed\n20 CHF\n5 of 16 places taken\n24 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1287193
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1223370@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270117T083000Z
+DTEND:20270117T183000Z
+SUMMARY:Sunday Morning Hyperia City Set Championship
+LOCATION:L'Ornithorynque Sàrl\, 45 Rue des Moulins\, CH-2000 Neuchâtel\
+ , SWITZERLAND
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1223370\nCo
+ re Constructed\n8 CHF\n1 of 32 places taken\n57 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1223370
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1287230@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270117T090000Z
+DTEND:20270117T210000Z
+SUMMARY:Sunday Morning Hyperia City Set Championship
+LOCATION:Ikigai Manga Shop\, 4 Rue des Pâquis\, CH-1201 Genève\, SWITZE
+ RLAND
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1287230\nCo
+ re Constructed\n20 CHF\n53 of 64 places taken\n51 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1287230
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1287035@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270117T100000Z
+DTEND:20270117T160000Z
+SUMMARY:Hyperia City Set Championship
+LOCATION:Birchler Cards and Collectibles (TCG League Valaisanne)\, Rue de
+  l'Eglise 11\, 1926 Fully\, Switzerland
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1287035\nCo
+ re Constructed\n15 CHF\n0 of 8 places taken\n56 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1287035
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1310903@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270123T083000Z
+DTEND:20270123T183000Z
+SUMMARY:Leloupbar "Hyperia City Set Championship"
+LOCATION:Leloupbar (Time Clutch Game)\, 26 Route de Praz-Repos\, CH-1084 
+ Carrouge\, SWITZERLAND
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1310903\nCo
+ re Constructed\n20 CHF\n0 of 24 places taken\n15 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1310903
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1044586@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270123T083000Z
+DTEND:20270123T183000Z
+SUMMARY:Saturday Morning Hyperia City Set Championship
+LOCATION:Le Maître de Jeux Sàrl\, 49A Rue du Scex\, CH-1950 Sion\, SWIT
+ ZERLAND
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1044586\nCo
+ re Constructed\n20 CHF\n12 of 32 places taken\n65 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1044586
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1315763@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270123T093000Z
+DTEND:20270123T173000Z
+SUMMARY:Hyperia City Set Championship à Tanigami Genève
+LOCATION:Tanigami Geneve\, 14 Rue Rousseau\, CH-1201 Genève\, SWITZERLAN
+ D
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1315763\nCo
+ re Constructed\n15 CHF\n15 of 16 places taken\n51 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1315763
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1125697@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270123T180000Z
+DTEND:20270124T040000Z
+SUMMARY:Saturday Evening Hyperia City Set Championship
+LOCATION:SoukoGames\, 10 quater R. de l'Europe\, 74200 THONON-LES-BAINS\,
+  FRANCE
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1125697\nCo
+ re Constructed\nFree\n9 of 24 places taken\n24 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1125697
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1317165@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270123T190000Z
+DTEND:20270124T030000Z
+SUMMARY:Samedi 23/01 ~  Championnat de set 14 : Hyperia City chez Ludi To
+ y'Z
+LOCATION:LUDI TOY'Z\, 4a Rue de Besançon\, 25300 DOUBS\, FRANCE
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1317165\nCo
+ re Constructed\n20 EUR\n4 of 12 places taken\n50 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1317165
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1241203@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270124T090000Z
+DTEND:20270124T190000Z
+SUMMARY:Hyperia City Set Championship - Qualif pour Local Qualifier !!
+LOCATION:Les Hauts Plateaux\, à définir - Bulle
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1241203\nCo
+ re Constructed\n20 CHF\n26 of 32 places taken\n34 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1241203
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1295937@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270205T170000Z
+DTEND:20270205T210000Z
+SUMMARY:The Inkdark Prerelease (Sealed)
+LOCATION:Yumesekai\, Av. du Tir-Fédéral 74\, 1024 Ecublens\, Switzerlan
+ d
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1295937\nSe
+ aled\n35 CHF\n1 of 12 places taken\n5 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1295937
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1241204@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270205T173000Z
+DTEND:20270205T213000Z
+SUMMARY:Friday Morning Into the Inkdark Prerelease (Sealed)
+LOCATION:Les Hauts Plateaux\, 43 Chemin de Folliéran\, CH-1630 Bulle\, S
+ WITZERLAND
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1241204\nSe
+ aled\n40 CHF\n3 of 16 places taken\n34 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1241204
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1268241@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270206T000000Z
+DTEND:20270206T040000Z
+SUMMARY:🔥 Avant Première Entrez en Encresombre Chez Oupi !
+LOCATION:Oupi\, 88 Rue du Commerce\, 74700 SALLANCHES\, FRANCE
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1268241\nSe
+ aled\n35 EUR\n0 of 16 places taken\n65 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1268241
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1264256@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270206T083000Z
+DTEND:20270206T133000Z
+SUMMARY:Into the Inkdark Prerelease (Sealed)
+LOCATION:Le Maître de Jeux Sàrl\, 49A Rue du Scex\, CH-1950 Sion\, SWIT
+ ZERLAND
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1264256\nSe
+ aled\n35 CHF\n3 of 32 places taken\n65 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1264256
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1245910@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270206T130000Z
+DTEND:20270206T163000Z
+SUMMARY:Saturday Afternoon Into the Inkdark Prerelease (Pack Rush)
+LOCATION:SoukoGames\, 10 quater R. de l'Europe\, 74200 THONON-LES-BAINS\,
+  FRANCE
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1245910\nPa
+ ck Rush\nFree\n0 of 24 places taken\n24 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1245910
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1245909@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270206T190000Z
+DTEND:20270207T000000Z
+SUMMARY:Saturday Evening Into the Inkdark Prerelease (Sealed)
+LOCATION:SoukoGames\, 10 quater R. de l'Europe\, 74200 THONON-LES-BAINS\,
+  FRANCE
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1245909\nSe
+ aled\n40 EUR\n2 of 24 places taken\n24 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1245909
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1284757@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270207T100000Z
+DTEND:20270207T130000Z
+SUMMARY:Entrez en Encresombre Avant-première
+LOCATION:Birchler Cards and Collectibles (TCG League Valaisanne)\, Rue de
+  l'Eglise 11\, 1926 Fully\, Switzerland
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1284757\nSe
+ aled\n35 CHF\n0 of 8 places taken\n56 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1284757
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1241585@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270209T173000Z
+DTEND:20270209T213000Z
+SUMMARY:Draft Arena - Into the Inkdark Prerelease (Sealed)
+LOCATION:Draft Arena\, Rue des Champs-Lovats 7\, CH-1400 Yverdon\, SWITZE
+ RLAND
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1241585\nSe
+ aled\n30 CHF\n0 of 12 places taken\n27 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1241585
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1303035@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270210T180000Z
+DTEND:20270210T220000Z
+SUMMARY:Subarashii Manga Bar - Into the Inkdark Prerelease (Sealed)
+LOCATION:Subarashii Manga Bar\, 8 Rue de la Barre\, CH-1005 Lausanne\, SW
+ ITZERLAND
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1303035\nSe
+ aled\n35 CHF\n0 of 12 places taken\n1 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/1303035
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-992846@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART:20270320T080000Z
+DTEND:20270321T190020Z
+SUMMARY:Disney Lorcana: Season of Villainy - Challenge Championship Quali
+ fier CCQ - Core
+LOCATION:DuBischDra - Board Game Café\, Kalkbreitestrasse\, Zürich\, Sw
+ itzerland
+DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/992846\nCor
+ e Constructed\n80 CHF\n39 of 128 places taken\n172 km from Lausanne
+URL:https://tcg.ravensburgerplay.com/events/992846
+END:VEVENT
+BEGIN:VEVENT
+UID:s-tur@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:Disney Lorcana Challenge Turin
+LOCATION:Turin\, Italy
+DESCRIPTION:Event page: https://www.disneylorcana.com/en-GB/play/lorcana-
+ challenge\nDates from a 2026-27 schedule summary. Confirm them on the of
+ ficial Challenge page before booking.
+URL:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
+END:VEVENT
+BEGIN:VEVENT
+UID:s-zrh-ccq@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:Challenge Championship Qualifier (CCQ) Zürich
+LOCATION:DuBischDra Board Game Café\, Kalkbreitestrasse 3\, Zürich
+DESCRIPTION:Event page: https://www.wellplayed.ch/products/disney-lorcana
+ -season-of-villainy-challenge-championship-qualifier-ccq-core\nCHF 80\, 
+ capped at 140 players. Swiss rounds on Saturday\, Top 32 on Sunday.
+URL:https://www.wellplayed.ch/products/disney-lorcana-season-of-villainy-
+ challenge-championship-qualifier-ccq-core
+END:VEVENT
+BEGIN:VEVENT
+UID:s-sul@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270426
+SUMMARY:Swiss Unity League National Championship
+LOCATION:Switzerland\, venue to be announced
+DESCRIPTION:Event page: https://lorcana.unityleague.gg/events\nDate windo
+ w from the Unity League terms\, not confirmed.
+URL:https://lorcana.unityleague.gg/events
+END:VEVENT
+BEGIN:VEVENT
+UID:s-lyon@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270510
+SUMMARY:Disney Lorcana Challenge Lyon
+LOCATION:Lyon\, France
+DESCRIPTION:Event page: https://www.disneylorcana.com/en-GB/play/lorcana-
+ challenge\nDates from a 2026-27 schedule summary. Confirm them on the of
+ ficial page.
+URL:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
+END:VEVENT
+BEGIN:VEVENT
+UID:s-utr@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270531
+SUMMARY:Disney Lorcana Challenge Utrecht
+LOCATION:Utrecht\, Netherlands
+DESCRIPTION:Event page: https://www.disneylorcana.com/en-GB/play/lorcana-
+ challenge\nDates from a 2026-27 schedule summary.
+URL:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
+END:VEVENT
+BEGIN:VEVENT
+UID:s-ukge@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270607
+SUMMARY:Challenge Championship Qualifier at UK Games Expo
+LOCATION:UKGE\, Birmingham\, UK
+DESCRIPTION:Event page: https://www.ukgamesexpo.co.uk/events/3353-disney-
+ lorcana-tcg-ccq/\nConfirm the dates before booking.
+URL:https://www.ukgamesexpo.co.uk/events/3353-disney-lorcana-tcg-ccq/
+END:VEVENT
+BEGIN:VEVENT
+UID:s-dus@lorcana-calendar
+DTSTAMP:20261217T001859Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270726
+SUMMARY:Disney Lorcana Challenge Düsseldorf
+LOCATION:Düsseldorf\, Germany
+DESCRIPTION:Event page: https://www.disneylorcana.com/en-GB/play/lorcana-
+ challenge\nDates from a 2026-27 schedule summary.
+URL:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
+END:VEVENT
+END:VCALENDAR
