@@ -67,7 +67,7 @@ def main():
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//lorcana-calendar//EN", "CALSCALE:GREGORIAN",
              "METHOD:PUBLISH", "X-WR-CALNAME:" + esc(cfg["calendar_name"]), "X-WR-TIMEZONE:Europe/Zurich",
              "REFRESH-INTERVAL;VALUE=DURATION:PT6H", "X-PUBLISHED-TTL:PT6H"]
-    seen, n = set(), 0
+    seen, n, nxt = set(), 0, []
     for e in sorted(raw, key=lambda x: x.get("start_datetime") or ""):
         if e.get("id") in seen or not e.get("start_datetime") or e.get("event_is_online"): continue
         seen.add(e.get("id"))
@@ -88,6 +88,10 @@ def main():
                 f"{e.get('registered_user_count') or 0} of {e['capacity']} places taken" if e.get("capacity") else "",
                 f"{round(dist)} km from {cfg['center_name']}" if dist is not None else ""]
         place = ", ".join(x for x in [st.get("name"), (e.get("full_address") or "").replace("\n", ", ")] if x)
+        nxt.append({"id": f"rph-{e['id']}", "name": (e.get("name") or "Lorcana event").strip(), "start": a.isoformat().replace("+00:00", "Z"),
+                    "end": b.isoformat().replace("+00:00", "Z"), "allDay": False, "store": st.get("name") or "", "city": st.get("city") or "",
+                    "km": round(dist) if dist is not None else None, "kind": k, "url": url, "cost": cost, "currency": cur,
+                    "capacity": e.get("capacity") or None, "registered": e.get("registered_user_count") or 0})
         lines += ["BEGIN:VEVENT", f"UID:rph-{e['id']}@lorcana-calendar", "DTSTAMP:" + now,
                   "DTSTART:" + a.strftime("%Y%m%dT%H%M%SZ"), "DTEND:" + b.strftime("%Y%m%dT%H%M%SZ"),
                   "SUMMARY:" + esc((e.get("name") or "Lorcana event").strip()), "LOCATION:" + esc(place),
@@ -101,11 +105,17 @@ def main():
                   "DTSTART;VALUE=DATE:" + x["start"].replace("-", ""), "DTEND;VALUE=DATE:" + end.strftime("%Y%m%d"),
                   "SUMMARY:" + esc(x["name"]), "LOCATION:" + esc(x.get("place")),
                   "DESCRIPTION:" + esc("\n".join(v for v in [("Event page: " + x["url"]) if x.get("url") else "", x.get("note", "")] if v))]
+        nxt.append({"id": x["id"], "name": x["name"], "start": x["start"], "end": x.get("end") or x["start"], "allDay": True,
+                    "store": x.get("place") or "", "city": "", "km": None, "kind": x.get("kind") or "big", "url": x.get("url") or "",
+                    "cost": None, "currency": "", "capacity": None, "registered": 0})
         if x.get("url"): lines.append("URL:" + x["url"])
         lines.append("END:VEVENT"); n += 1
     lines.append("END:VCALENDAR")
     body = "\r\n".join(fold(l) for l in lines) + "\r\n"
     open(f"{HERE}/lorcana.ics", "w", encoding="utf-8", newline="").write(body)
+    nxt.sort(key=lambda v: v["start"])
+    json.dump({"updated": now, "center": cfg["center_name"], "radius_km": cfg["radius_km"], "events": nxt},
+              open(f"{HERE}/next.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     print(f"{n} events written to lorcana.ics ({len(raw)} fetched)")
     if n == 0: sys.exit("No events: not overwriting with an empty calendar is safer, so failing.")
 
