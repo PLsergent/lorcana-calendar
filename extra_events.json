@@ -7,7 +7,8 @@
     "place": "Turin, Italy",
     "url": "https://www.disneylorcana.com/en-GB/play/lorcana-challenge",
     "note": "Dates from a 2026-27 schedule summary. Confirm them on the official Challenge page before booking.",
-    "kind": "dlc"
+    "kind": "dlc",
+    "city": "Turin"
   },
   {
     "id": "s-zrh-ccq",
@@ -17,7 +18,8 @@
     "place": "DuBischDra Board Game Café, Kalkbreitestrasse 3, Zürich",
     "url": "https://www.wellplayed.ch/products/disney-lorcana-season-of-villainy-challenge-championship-qualifier-ccq-core",
     "note": "CHF 80, capped at 140 players. Swiss rounds on Saturday, Top 32 on Sunday.",
-    "kind": "ccq"
+    "kind": "ccq",
+    "city": "Zürich"
   },
   {
     "id": "s-sul",
@@ -27,7 +29,8 @@
     "place": "Switzerland, venue to be announced",
     "url": "https://lorcana.unityleague.gg/events",
     "note": "Date window from the Unity League terms, not confirmed.",
-    "kind": "big"
+    "kind": "big",
+    "city": "Switzerland"
   },
   {
     "id": "s-lyon",
@@ -37,7 +40,8 @@
     "place": "Lyon, France",
     "url": "https://www.disneylorcana.com/en-GB/play/lorcana-challenge",
     "note": "Dates from a 2026-27 schedule summary. Confirm them on the official page.",
-    "kind": "dlc"
+    "kind": "dlc",
+    "city": "Lyon"
   },
   {
     "id": "s-utr",
@@ -47,7 +51,8 @@
     "place": "Utrecht, Netherlands",
     "url": "https://www.disneylorcana.com/en-GB/play/lorcana-challenge",
     "note": "Dates from a 2026-27 schedule summary.",
-    "kind": "dlc"
+    "kind": "dlc",
+    "city": "Utrecht"
   },
   {
     "id": "s-ukge",
@@ -57,7 +62,8 @@
     "place": "UKGE, Birmingham, UK",
     "url": "https://www.ukgamesexpo.co.uk/events/3353-disney-lorcana-tcg-ccq/",
     "note": "Confirm the dates before booking.",
-    "kind": "ccq"
+    "kind": "ccq",
+    "city": "Birmingham"
   },
   {
     "id": "s-dus",
@@ -67,6 +73,7 @@
     "place": "Düsseldorf, Germany",
     "url": "https://www.disneylorcana.com/en-GB/play/lorcana-challenge",
     "note": "Dates from a 2026-27 schedule summary.",
-    "kind": "dlc"
+    "kind": "dlc",
+    "city": "Düsseldorf"
   }
 ]

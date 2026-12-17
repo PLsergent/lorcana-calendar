@@ -106,7 +106,7 @@ def main():
                   "SUMMARY:" + esc(x["name"]), "LOCATION:" + esc(x.get("place")),
                   "DESCRIPTION:" + esc("\n".join(v for v in [("Event page: " + x["url"]) if x.get("url") else "", x.get("note", "")] if v))]
         nxt.append({"id": x["id"], "name": x["name"], "start": x["start"], "end": x.get("end") or x["start"], "allDay": True,
-                    "store": x.get("place") or "", "city": "", "km": None, "kind": x.get("kind") or "big", "url": x.get("url") or "",
+                    "store": x.get("place") or "", "city": x.get("city") or "", "km": None, "kind": x.get("kind") or "big", "url": x.get("url") or "",
                     "cost": None, "currency": "", "capacity": None, "registered": 0})
         if x.get("url"): lines.append("URL:" + x["url"])
         lines.append("END:VEVENT"); n += 1
