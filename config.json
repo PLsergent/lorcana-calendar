@@ -2,8 +2,8 @@
   "center_name": "Lausanne",
   "latitude": 46.5197,
   "longitude": 6.6323,
-  "radius_km": 75,
+  "radius_km": 40,
   "days_ahead": 365,
-  "include_league_nights": false,
+  "include_league_nights": true,
   "calendar_name": "Lorcana events around Lausanne"
 }
