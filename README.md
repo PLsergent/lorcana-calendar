@@ -14,7 +14,7 @@ Each event's notes start with its Play Hub link.
 Settings → Apps → Calendar → Calendar Accounts → Add Account → Other → Add Subscribed Calendar, then paste:
 
 ```
-https://raw.githubusercontent.com/OWNER/lorcana-calendar/main/lorcana.ics
+https://raw.githubusercontent.com/PLsergent/lorcana-calendar/main/lorcana.ics
 ```
 
 ## Change what it contains
