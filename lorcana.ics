@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:rph-1074657@lorcana-calendar
-DTSTAMP:20261220T101543Z
+DTSTAMP:20261221T120209Z
 DTSTART:20270109T090000Z
 DTEND:20270109T170000Z
 SUMMARY:Hyperia City Set Championship
@@ -20,7 +20,7 @@ URL:https://tcg.ravensburgerplay.com/events/1074657
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-1287200@lorcana-calendar
-DTSTAMP:20261220T101543Z
+DTSTAMP:20261221T120209Z
 DTSTART:20270110T093000Z
 DTEND:20270110T173000Z
 SUMMARY:Draft Arena - Hyperia City Set Championship (10.01.27 - 10h30)
@@ -32,7 +32,7 @@ URL:https://tcg.ravensburgerplay.com/events/1287200
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-1207480@lorcana-calendar
-DTSTAMP:20261220T101543Z
+DTSTAMP:20261221T120209Z
 DTSTART:20270116T130000Z
 DTEND:20270116T170000Z
 SUMMARY:Saturday Afternoon Weekly Play (Constructed)
@@ -44,7 +44,7 @@ URL:https://tcg.ravensburgerplay.com/events/1207480
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-1287193@lorcana-calendar
-DTSTAMP:20261220T101543Z
+DTSTAMP:20261221T120209Z
 DTSTART:20270116T213000Z
 DTEND:20270117T053000Z
 SUMMARY:Saturday Night Hyperia City Set Championship
@@ -55,7 +55,7 @@ URL:https://tcg.ravensburgerplay.com/events/1287193
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-1310903@lorcana-calendar
-DTSTAMP:20261220T101543Z
+DTSTAMP:20261221T120209Z
 DTSTART:20270123T083000Z
 DTEND:20270123T183000Z
 SUMMARY:Leloupbar "Hyperia City Set Championship"
@@ -67,7 +67,7 @@ URL:https://tcg.ravensburgerplay.com/events/1310903
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-1125697@lorcana-calendar
-DTSTAMP:20261220T101543Z
+DTSTAMP:20261221T120209Z
 DTSTART:20270123T180000Z
 DTEND:20270124T040000Z
 SUMMARY:Saturday Evening Hyperia City Set Championship
@@ -79,18 +79,18 @@ URL:https://tcg.ravensburgerplay.com/events/1125697
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-1241203@lorcana-calendar
-DTSTAMP:20261220T101543Z
+DTSTAMP:20261221T120209Z
 DTSTART:20270124T090000Z
 DTEND:20270124T190000Z
 SUMMARY:Hyperia City Set Championship - Qualif pour Local Qualifier !!
 LOCATION:Les Hauts Plateaux\, à définir - Bulle
 DESCRIPTION:Play Hub: https://tcg.ravensburgerplay.com/events/1241203\nCo
- re Constructed\n20 CHF\n26 of 32 places taken\n34 km from Lausanne
+ re Constructed\n20 CHF\n27 of 32 places taken\n34 km from Lausanne
 URL:https://tcg.ravensburgerplay.com/events/1241203
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-1295937@lorcana-calendar
-DTSTAMP:20261220T101543Z
+DTSTAMP:20261221T120209Z
 DTSTART:20270205T170000Z
 DTEND:20270205T210000Z
 SUMMARY:The Inkdark Prerelease (Sealed)
@@ -102,7 +102,7 @@ URL:https://tcg.ravensburgerplay.com/events/1295937
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-1241204@lorcana-calendar
-DTSTAMP:20261220T101543Z
+DTSTAMP:20261221T120209Z
 DTSTART:20270205T173000Z
 DTEND:20270205T213000Z
 SUMMARY:Friday Morning Into the Inkdark Prerelease (Sealed)
@@ -114,7 +114,7 @@ URL:https://tcg.ravensburgerplay.com/events/1241204
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-1245910@lorcana-calendar
-DTSTAMP:20261220T101543Z
+DTSTAMP:20261221T120209Z
 DTSTART:20270206T130000Z
 DTEND:20270206T163000Z
 SUMMARY:Saturday Afternoon Into the Inkdark Prerelease (Pack Rush)
@@ -126,7 +126,7 @@ URL:https://tcg.ravensburgerplay.com/events/1245910
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-1245909@lorcana-calendar
-DTSTAMP:20261220T101543Z
+DTSTAMP:20261221T120209Z
 DTSTART:20270206T190000Z
 DTEND:20270207T000000Z
 SUMMARY:Saturday Evening Into the Inkdark Prerelease (Sealed)
@@ -138,7 +138,7 @@ URL:https://tcg.ravensburgerplay.com/events/1245909
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-1241585@lorcana-calendar
-DTSTAMP:20261220T101543Z
+DTSTAMP:20261221T120209Z
 DTSTART:20270209T173000Z
 DTEND:20270209T213000Z
 SUMMARY:Draft Arena - Into the Inkdark Prerelease (Sealed)
@@ -150,7 +150,7 @@ URL:https://tcg.ravensburgerplay.com/events/1241585
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-1303035@lorcana-calendar
-DTSTAMP:20261220T101543Z
+DTSTAMP:20261221T120209Z
 DTSTART:20270210T180000Z
 DTEND:20270210T220000Z
 SUMMARY:Subarashii Manga Bar - Into the Inkdark Prerelease (Sealed)
@@ -162,7 +162,7 @@ URL:https://tcg.ravensburgerplay.com/events/1303035
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-992846@lorcana-calendar
-DTSTAMP:20261220T101543Z
+DTSTAMP:20261221T120209Z
 DTSTART:20270320T080000Z
 DTEND:20270321T190020Z
 SUMMARY:Disney Lorcana: Season of Villainy - Challenge Championship Quali
@@ -175,7 +175,7 @@ URL:https://tcg.ravensburgerplay.com/events/992846
 END:VEVENT
 BEGIN:VEVENT
 UID:s-tur@lorcana-calendar
-DTSTAMP:20261220T101543Z
+DTSTAMP:20261221T120209Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270308
 SUMMARY:Disney Lorcana Challenge Turin
@@ -187,7 +187,7 @@ URL:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:s-zrh-ccq@lorcana-calendar
-DTSTAMP:20261220T101543Z
+DTSTAMP:20261221T120209Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270322
 SUMMARY:Challenge Championship Qualifier (CCQ) Zürich
@@ -200,7 +200,7 @@ URL:https://www.wellplayed.ch/products/disney-lorcana-season-of-villainy-
 END:VEVENT
 BEGIN:VEVENT
 UID:s-sul@lorcana-calendar
-DTSTAMP:20261220T101543Z
+DTSTAMP:20261221T120209Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270426
 SUMMARY:Swiss Unity League National Championship
@@ -211,7 +211,7 @@ URL:https://lorcana.unityleague.gg/events
 END:VEVENT
 BEGIN:VEVENT
 UID:s-lyon@lorcana-calendar
-DTSTAMP:20261220T101543Z
+DTSTAMP:20261221T120209Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270510
 SUMMARY:Disney Lorcana Challenge Lyon
@@ -223,7 +223,7 @@ URL:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:s-utr@lorcana-calendar
-DTSTAMP:20261220T101543Z
+DTSTAMP:20261221T120209Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270531
 SUMMARY:Disney Lorcana Challenge Utrecht
@@ -234,7 +234,7 @@ URL:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:s-ukge@lorcana-calendar
-DTSTAMP:20261220T101543Z
+DTSTAMP:20261221T120209Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270607
 SUMMARY:Challenge Championship Qualifier at UK Games Expo
@@ -245,7 +245,7 @@ URL:https://www.ukgamesexpo.co.uk/events/3353-disney-lorcana-tcg-ccq/
 END:VEVENT
 BEGIN:VEVENT
 UID:s-dus@lorcana-calendar
-DTSTAMP:20261220T101543Z
+DTSTAMP:20261221T120209Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270726
 SUMMARY:Disney Lorcana Challenge Düsseldorf
