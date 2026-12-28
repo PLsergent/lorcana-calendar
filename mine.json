@@ -1,23 +1,11 @@
 {
- "updated": "20261217T155540Z",
+ "updated": "2026-12-28T08:35:41.722Z",
  "events": [
   {
-   "id": "rph-1229602",
-   "name": "Tournoi de Noël - Coffret Curator et D23",
-   "start": "2026-12-20T09:00:00Z",
-   "end": "2026-12-20T19:00:00Z",
-   "allDay": false,
-   "store": "Les Hauts Plateaux",
-   "city": "Bulle",
-   "kind": "store",
-   "url": "https://tcg.ravensburgerplay.com/events/1229602",
-   "status": "going"
-  },
-  {
-   "id": "rph-1074657",
+   "id": "s-mg-0109",
    "name": "Hyperia City Set Championship",
-   "start": "2027-01-09T09:00:00Z",
-   "end": "2027-01-09T17:00:00Z",
+   "start": "2027-01-09T09:00:00.000Z",
+   "end": "2027-01-09",
    "allDay": false,
    "store": "Mighty Games",
    "city": "Lausanne",
@@ -26,10 +14,22 @@
    "status": "interested"
   },
   {
-   "id": "rph-1287230",
+   "id": "s-ge-0116",
+   "name": "Hyperia City Set Championship",
+   "start": "2027-01-16T09:00:00.000Z",
+   "end": "2027-01-16",
+   "allDay": false,
+   "store": "L'épée à 2 Nains",
+   "city": "Genève",
+   "kind": "setchamp",
+   "url": "https://tcg.ravensburgerplay.com/events/1296224",
+   "status": "interested"
+  },
+  {
+   "id": "s-ge-0117",
    "name": "Sunday Morning Hyperia City Set Championship",
-   "start": "2027-01-17T09:00:00Z",
-   "end": "2027-01-17T21:00:00Z",
+   "start": "2027-01-17T09:00:00.000Z",
+   "end": "2027-01-17",
    "allDay": false,
    "store": "Ikigai Manga Shop",
    "city": "Genève",
@@ -38,10 +38,10 @@
    "status": "going"
   },
   {
-   "id": "rph-1241203",
-   "name": "Hyperia City Set Championship - Qualif pour Local Qualifier !!",
-   "start": "2027-01-24T09:00:00Z",
-   "end": "2027-01-24T19:00:00Z",
+   "id": "s-bulle-0124",
+   "name": "Sunday Morning Hyperia City Set Championship",
+   "start": "2027-01-24T09:00:00.000Z",
+   "end": "2027-01-24",
    "allDay": false,
    "store": "Les Hauts Plateaux",
    "city": "Bulle",
